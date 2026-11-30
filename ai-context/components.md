@@ -31,6 +31,7 @@ Status: **code** = in `packages/react` and Figma. Every library component has co
 | Divider | code | — | Separating groups in a panel | hr |
 | Dialog | code | open, onClose, title, actions | Confirming a destructive or blocking step | Native dialog with showModal (focus trapped, Esc closes), aria-labelledby, focus returns to the opener |
 | Textarea | code | label, hint, error, rows | Long free text | Same as Text input; resizes vertically |
+| File upload | code | label, hint, error, disabled, accept, file, onFileChange (Figma State: Default, Drag over, Error, Disabled, File selected) | One file the service needs, by button or drop | Group named by the visible label; "Choose file" adds it as hidden text; hint and error via aria-describedby; 2 px border in Error and Drag over; focus moves to Remove after choosing and back after Remove |
 | Step indicator | code | steps, current, showLabels, headingLevel | Linear multi-step forms (3–7 steps), below the h1 | ol with aria-current="step", hidden "completed"/"not completed", focus to the step heading on change |
 | Icon button | code | icon, label, pressed, variant ghost/primary | Compact actions | label is required; aria-pressed for toggles |
 | Tooltip | code | label, placement top/bottom/left/right, defaultOpen, children (the trigger) | Naming an icon-only control or a one-line, non-essential hint | role="tooltip"; trigger gets aria-describedby; opens on hover and focus, stays while hovered, Esc closes (WCAG 1.4.13); text only |

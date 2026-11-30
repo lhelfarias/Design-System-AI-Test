@@ -34,6 +34,8 @@ const cases = [
   { name: "simulator-review-desktop", hash: "simulator", width: 1440, height: 1000, act: async (p) => { await p.click("button[type=submit]"); await p.click("button[type=submit]"); } },
   { name: "components-tooltip-desktop", hash: "components", width: 1440, height: 1000, act: async (p) => { await p.getByRole("button", { name: "About the message field" }).focus(); } },
   { name: "components-tooltip-mobile", hash: "components", width: 360, height: 800, act: async (p) => { await p.getByRole("button", { name: "About the message field" }).focus(); } },
+  { name: "components-file-selected-desktop", hash: "components", width: 1440, height: 1000, act: async (p) => { await p.locator("input[type=file]").first().setInputFiles({ name: "payslip.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4") }); } },
+  { name: "components-file-selected-mobile", hash: "components", width: 360, height: 800, act: async (p) => { await p.locator("input[type=file]").first().setInputFiles({ name: "payslip.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4") }); } },
   { name: "components-dialog-desktop", hash: "components", width: 1440, height: 1000, act: async (p) => { await p.getByRole("button", { name: "Cancel the request" }).click(); } },
 ];
 // A11Y_ONLY=prototype checks only the participant prototype (npm run check:prototype); the default run skips it.
