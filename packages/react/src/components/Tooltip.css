@@ -1,0 +1,34 @@
+/* Figma: Tooltip. Box: color/surface/inverse, text: color/text/inverse, typography/body-sm.
+   Padding space/inset/xs × space/inset/sm, radius/control. Arrow: size/dot wide and tall, pointing to the trigger. */
+.ds-tooltip-anchor { position: relative; display: inline-flex; }
+
+.ds-tooltip {
+  position: absolute;
+  z-index: 1;
+  width: max-content;
+  max-width: calc(100vw - 2 * var(--layout-margin-compact));
+  padding: var(--space-inset-xs) var(--space-inset-sm);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+  font: var(--typography-body-sm);
+}
+.ds-tooltip[hidden] { display: none; }
+
+.ds-tooltip::before { content: ""; position: absolute; border-style: solid; border-color: transparent; }
+
+/* Top: tooltip above the trigger, arrow below the box pointing down. */
+.ds-tooltip--top { bottom: 100%; left: 50%; transform: translateX(-50%); margin-bottom: var(--size-dot); }
+.ds-tooltip--top::before { top: 100%; left: 50%; transform: translateX(-50%); border-width: var(--size-dot) calc(var(--size-dot) / 2) 0; border-top-color: var(--color-surface-inverse); }
+
+/* Bottom: tooltip below the trigger, arrow above the box pointing up. */
+.ds-tooltip--bottom { top: 100%; left: 50%; transform: translateX(-50%); margin-top: var(--size-dot); }
+.ds-tooltip--bottom::before { bottom: 100%; left: 50%; transform: translateX(-50%); border-width: 0 calc(var(--size-dot) / 2) var(--size-dot); border-bottom-color: var(--color-surface-inverse); }
+
+/* Left: tooltip left of the trigger, arrow on the right pointing right. */
+.ds-tooltip--left { right: 100%; top: 50%; transform: translateY(-50%); margin-right: var(--size-dot); }
+.ds-tooltip--left::before { left: 100%; top: 50%; transform: translateY(-50%); border-width: calc(var(--size-dot) / 2) 0 calc(var(--size-dot) / 2) var(--size-dot); border-left-color: var(--color-surface-inverse); }
+
+/* Right: tooltip right of the trigger, arrow on the left pointing left. */
+.ds-tooltip--right { left: 100%; top: 50%; transform: translateY(-50%); margin-left: var(--size-dot); }
+.ds-tooltip--right::before { right: 100%; top: 50%; transform: translateY(-50%); border-width: calc(var(--size-dot) / 2) var(--size-dot) calc(var(--size-dot) / 2) 0; border-right-color: var(--color-surface-inverse); }

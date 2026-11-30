@@ -33,6 +33,7 @@ Status: **code** = in `packages/react` and Figma. Every library component has co
 | Textarea | code | label, hint, error, rows | Long free text | Same as Text input; resizes vertically |
 | Step indicator | code | steps, current, showLabels, headingLevel | Linear multi-step forms (3–7 steps), below the h1 | ol with aria-current="step", hidden "completed"/"not completed", focus to the step heading on change |
 | Icon button | code | icon, label, pressed, variant ghost/primary | Compact actions | label is required; aria-pressed for toggles |
+| Tooltip | code | label, placement top/bottom/left/right, defaultOpen, children (the trigger) | Naming an icon-only control or a one-line, non-essential hint | role="tooltip"; trigger gets aria-describedby; opens on hover and focus, stays while hovered, Esc closes (WCAG 1.4.13); text only |
 | Nav item | code | icon, href, current | App side navigation | aria-current="page" |
 | Track list (Track row) | code | tracks, current, onPlay | Song lists | Table; play button names the song and artist |
 | Player bar | code | track, playing, onToggle, onPrev, onNext | Music playback | Native range inputs with labels and aria-valuetext |
