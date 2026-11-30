@@ -1,5 +1,6 @@
 export * from "./components/Button";
 export * from "./components/TextInput";
+export * from "./components/FileUpload";
 export * from "./components/Select";
 export * from "./components/Choice";
 export * from "./components/Fieldset";

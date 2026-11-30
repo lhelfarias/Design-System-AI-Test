@@ -1,0 +1,55 @@
+/* Figma: File upload. There are no file-upload component tokens, so it uses system tokens only. */
+.ds-file-upload { display: flex; flex-direction: column; gap: var(--space-stack-xs); width: 100%; }
+.ds-file-upload__label { margin: 0; font: var(--typography-label); color: var(--color-text-default); }
+.ds-file-upload__hint { margin: 0; font: var(--typography-body-sm); color: var(--color-text-muted); }
+.ds-file-upload__icon { width: var(--size-indicator); height: var(--size-indicator); flex: none; }
+
+/* dropzone */
+.ds-file-upload__dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-stack-sm);
+  min-height: var(--size-target-min);
+  padding: var(--space-inset-xl);
+  border: var(--border-width-default) solid var(--color-border-control);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-default);
+  color: var(--color-text-muted);
+}
+.ds-file-upload__drop-text { margin: 0; font: var(--typography-body-sm); color: var(--color-text-muted); text-align: center; }
+/* Drag over and Error: 2 px border, so the change is not shown by color alone. */
+.ds-file-upload__dropzone--drag-over { background: var(--color-surface-brand-subtle); border-width: var(--border-width-strong); border-color: var(--color-border-focus); }
+.ds-file-upload__dropzone--error { border-width: var(--border-width-strong); border-color: var(--color-border-error); }
+.ds-file-upload__dropzone--disabled { background: var(--color-action-disabled-background); border-color: var(--color-action-disabled-border); color: var(--color-text-disabled); }
+.ds-file-upload__dropzone--disabled .ds-file-upload__drop-text { color: var(--color-text-disabled); }
+
+/* file (State=File selected) */
+.ds-file-upload__file {
+  display: flex;
+  align-items: center;
+  gap: var(--space-inline-sm);
+  min-height: var(--size-target-min);
+  padding: var(--space-inset-sm) var(--space-inset-lg);
+  border: var(--border-width-default) solid var(--color-border-control);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-default);
+  color: var(--color-text-default);
+}
+.ds-file-upload__file-name { flex: 1 1 0; min-width: 0; margin: 0; font: var(--typography-body); overflow-wrap: anywhere; }
+/* Remove looks like the Link but is a button: it acts on the page, it does not navigate.
+   The negative margin keeps the 44 px target inside the 44 px row. */
+.ds-file-upload__remove {
+  flex: none;
+  min-height: var(--size-target-min);
+  margin-block: calc(-1 * var(--space-inset-sm));
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--typography-body);
+  color: var(--color-text-link);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.ds-file-upload__remove:hover { color: var(--color-text-link-hover); }
+.ds-file-upload__remove:disabled { color: var(--color-text-disabled); cursor: not-allowed; }
