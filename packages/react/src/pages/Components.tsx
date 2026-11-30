@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Container, Panel, Card, Link, BackLink, Divider, Textarea, Search, Tabs, Dialog, Button, Table, AlbumTile, NoteIcon, FileUpload } from "..";
+import { Container, Panel, Card, Link, BackLink, Divider, Textarea, Search, Tabs, Dialog, Button, Table, AlbumTile, NoteIcon, FileUpload, IconButton, Tooltip } from "..";
 import { Shell } from "./Shell";
 import "./Components.css";
 
@@ -21,6 +21,7 @@ export function Components() {
             <h2 id="cmp-forms">Forms</h2>
             <Search />
             <Textarea label="Message" hint="Do not include personal information" />
+            <p className="cmp-inline">Tooltip <Tooltip label="We read every message within two working days" placement="right"><IconButton icon="info" label="About the message field" /></Tooltip></p>
           </Panel>
         </div>
         <div className="cmp-grid">

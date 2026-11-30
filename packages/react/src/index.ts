@@ -18,3 +18,4 @@ export * from "./components/Card";
 export * from "./components/Search";
 export * from "./components/Tabs";
 export * from "./components/Dialog";
+export * from "./components/Tooltip";
