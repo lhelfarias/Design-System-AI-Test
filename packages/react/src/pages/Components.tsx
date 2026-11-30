@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Container, Panel, Card, Link, BackLink, Divider, Textarea, Search, Tabs, Dialog, Button, Table, AlbumTile, NoteIcon } from "..";
+import { Container, Panel, Card, Link, BackLink, Divider, Textarea, Search, Tabs, Dialog, Button, Table, AlbumTile, NoteIcon, FileUpload } from "..";
 import { Shell } from "./Shell";
 import "./Components.css";
 
@@ -21,6 +21,16 @@ export function Components() {
             <h2 id="cmp-forms">Forms</h2>
             <Search />
             <Textarea label="Message" hint="Do not include personal information" />
+          </Panel>
+        </div>
+        <div className="cmp-grid">
+          <Panel variant="solid" padding="xl" aria-labelledby="cmp-upload">
+            <h2 id="cmp-upload">File upload</h2>
+            <FileUpload label="Proof of income" hint="PDF, JPG or PNG, up to 10 MB" accept=".pdf,.jpg,.jpeg,.png" name="proof" />
+          </Panel>
+          <Panel variant="solid" padding="xl" aria-labelledby="cmp-upload-error">
+            <h2 id="cmp-upload-error">File upload with an error</h2>
+            <FileUpload label="Bank statement" hint="PDF, up to 10 MB" error="Select a file to upload" accept=".pdf" name="statement" />
           </Panel>
         </div>
         <h2 className="cmp-h2">Cards</h2>
