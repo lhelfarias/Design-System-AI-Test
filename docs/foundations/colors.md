@@ -7,7 +7,7 @@ Every color is a variable. Pick by **meaning** (system tokens), never by hex. Sa
 
 1. Pages and layouts: use **system** colors (`color.text.*`, `color.surface.*`, `color.border.*`, `color.action.*`, `color.feedback.*`).
 2. Inside a component: use its **component** tokens (`button.primary.background`); they point to system.
-3. Never use **reference** colors (`color.blue.600`) in screens or components; they only feed system tokens.
+3. Never use **reference** colors (`color.primary.600`) in screens or components; they only feed system tokens.
 4. Text on any surface must pass 4.5:1; borders and focus 3:1. The pairs below are checked on every pull request.
 5. Dark areas (TV, title band) are not new colors: the same tokens switch to the **tv** mode.
 
@@ -19,17 +19,17 @@ Raw values. Only system tokens point to them.
 
 | Token | Hex | CSS |
 |---|---|---|
-| `color.blue.50` | `#EBF1FF` | `--color-blue-50` |
-| `color.blue.100` | `#D2E1FE` | `--color-blue-100` |
-| `color.blue.200` | `#A8C3FA` | `--color-blue-200` |
-| `color.blue.300` | `#6A97F0` | `--color-blue-300` |
-| `color.blue.400` | `#326CE2` | `--color-blue-400` |
-| `color.blue.500` | `#184FBF` | `--color-blue-500` |
-| `color.blue.600` | `#0A3B9E` | `--color-blue-600` |
-| `color.blue.700` | `#032D81` | `--color-blue-700` |
-| `color.blue.800` | `#02215E` | `--color-blue-800` |
-| `color.blue.900` | `#021741` | `--color-blue-900` |
-| `color.blue.950` | `#010B24` | `--color-blue-950` |
+| `color.primary.50` | `#EBF1FF` | `--color-primary-50` |
+| `color.primary.100` | `#D2E1FE` | `--color-primary-100` |
+| `color.primary.200` | `#A8C3FA` | `--color-primary-200` |
+| `color.primary.300` | `#6A97F0` | `--color-primary-300` |
+| `color.primary.400` | `#326CE2` | `--color-primary-400` |
+| `color.primary.500` | `#184FBF` | `--color-primary-500` |
+| `color.primary.600` | `#0A3B9E` | `--color-primary-600` |
+| `color.primary.700` | `#032D81` | `--color-primary-700` |
+| `color.primary.800` | `#02215E` | `--color-primary-800` |
+| `color.primary.900` | `#021741` | `--color-primary-900` |
+| `color.primary.950` | `#010B24` | `--color-primary-950` |
 | `color.neutral.0` | `#FFFFFF` | `--color-neutral-0` |
 | `color.neutral.50` | `#F7F7F7` | `--color-neutral-50` |
 | `color.neutral.100` | `#F2F2F2` | `--color-neutral-100` |
@@ -37,23 +37,23 @@ Raw values. Only system tokens point to them.
 | `color.neutral.400` | `#9E9E9E` | `--color-neutral-400` |
 | `color.neutral.600` | `#6B6B6B` | `--color-neutral-600` |
 | `color.neutral.900` | `#232323` | `--color-neutral-900` |
-| `color.green.50` | `#E8F5EC` | `--color-green-50` |
-| `color.green.300` | `#7BD99A` | `--color-green-300` |
-| `color.green.700` | `#146C2E` | `--color-green-700` |
-| `color.red.50` | `#FCE9EA` | `--color-red-50` |
-| `color.red.300` | `#FF9B94` | `--color-red-300` |
-| `color.red.700` | `#B3261E` | `--color-red-700` |
-| `color.amber.50` | `#FFF4DC` | `--color-amber-50` |
-| `color.amber.300` | `#FFD27A` | `--color-amber-300` |
-| `color.amber.500` | `#F5A623` | `--color-amber-500` |
-| `color.amber.700` | `#8A5A00` | `--color-amber-700` |
-| `color.azure.50` | `#E6F0FA` | `--color-azure-50` |
-| `color.azure.300` | `#8CC4F5` | `--color-azure-300` |
-| `color.azure.700` | `#0A5AA6` | `--color-azure-700` |
-| `color.white-alpha.8` | `#FFFFFF14` | `--color-white-alpha-8` |
-| `color.white-alpha.16` | `#FFFFFF29` | `--color-white-alpha-16` |
-| `color.white-alpha.24` | `#FFFFFF3D` | `--color-white-alpha-24` |
-| `color.white-alpha.75` | `#FFFFFFBF` | `--color-white-alpha-75` |
+| `color.success.50` | `#E8F5EC` | `--color-success-50` |
+| `color.success.300` | `#7BD99A` | `--color-success-300` |
+| `color.success.700` | `#146C2E` | `--color-success-700` |
+| `color.error.50` | `#FCE9EA` | `--color-error-50` |
+| `color.error.300` | `#FF9B94` | `--color-error-300` |
+| `color.error.700` | `#B3261E` | `--color-error-700` |
+| `color.warning.50` | `#FFF4DC` | `--color-warning-50` |
+| `color.warning.300` | `#FFD27A` | `--color-warning-300` |
+| `color.warning.500` | `#F5A623` | `--color-warning-500` |
+| `color.warning.700` | `#8A5A00` | `--color-warning-700` |
+| `color.info.50` | `#E6F0FA` | `--color-info-50` |
+| `color.info.300` | `#8CC4F5` | `--color-info-300` |
+| `color.info.700` | `#0A5AA6` | `--color-info-700` |
+| `color.neutral-alpha.8` | `#FFFFFF14` | `--color-neutral-alpha-8` |
+| `color.neutral-alpha.16` | `#FFFFFF29` | `--color-neutral-alpha-16` |
+| `color.neutral-alpha.24` | `#FFFFFF3D` | `--color-neutral-alpha-24` |
+| `color.neutral-alpha.75` | `#FFFFFFBF` | `--color-neutral-alpha-75` |
 
 ## System colors
 
@@ -68,11 +68,11 @@ Text and icons. Never use a surface or border color for text.
 | Token | Default | tv | Points to | Use |
 |---|---|---|---|---|
 | `color.text.default` | `#232323` | `#F7F7F7` | `color.neutral.900` · tv: `color.neutral.50` |  |
-| `color.text.muted` | `#6B6B6B` | `#DDDDDD` | `color.neutral.600` · tv: `color.neutral.300` | Not on blue 100 or darker. |
-| `color.text.inverse` | `#FFFFFF` | `#021741` | `color.neutral.0` · tv: `color.blue.900` |  |
-| `color.text.brand` | `#032D81` | `#A8C3FA` | `color.blue.700` · tv: `color.blue.200` |  |
-| `color.text.link` | `#184FBF` | `#A8C3FA` | `color.blue.500` · tv: `color.blue.200` |  |
-| `color.text.link-hover` | `#032D81` | `#D2E1FE` | `color.blue.700` · tv: `color.blue.100` |  |
+| `color.text.muted` | `#6B6B6B` | `#DDDDDD` | `color.neutral.600` · tv: `color.neutral.300` | Not on primary 100 or darker. |
+| `color.text.inverse` | `#FFFFFF` | `#021741` | `color.neutral.0` · tv: `color.primary.900` |  |
+| `color.text.brand` | `#032D81` | `#A8C3FA` | `color.primary.700` · tv: `color.primary.200` |  |
+| `color.text.link` | `#184FBF` | `#A8C3FA` | `color.primary.500` · tv: `color.primary.200` |  |
+| `color.text.link-hover` | `#032D81` | `#D2E1FE` | `color.primary.700` · tv: `color.primary.100` |  |
 | `color.text.disabled` | `#9E9E9E` | `#6B6B6B` | `color.neutral.400` · tv: `color.neutral.600` | Exempt from contrast requirements. |
 
 ### Surface
@@ -83,14 +83,14 @@ Backgrounds: page canvas, panels, glass cards and the navy title band.
 
 | Token | Default | tv | Points to | Use |
 |---|---|---|---|---|
-| `color.surface.default` | `#FFFFFF` | `#FFFFFF14` | `color.neutral.0` · tv: `color.white-alpha.8` |  |
-| `color.surface.subtle` | `#F2F2F2` | `#010B24` | `color.neutral.100` · tv: `color.blue.950` |  |
-| `color.surface.brand-subtle` | `#EBF1FF` | `#FFFFFF29` | `color.blue.50` · tv: `color.white-alpha.16` |  |
-| `color.surface.inverse` | `#02215E` | `#F7F7F7` | `color.blue.800` · tv: `color.neutral.50` |  |
-| `color.surface.page-start` | `#F2F2F2` | `#02215E` | `color.neutral.100` · tv: `color.blue.800` | Page background, gradient start. |
-| `color.surface.page-end` | `#DDDDDD` | `#010B24` | `color.neutral.300` · tv: `color.blue.950` | Page background, gradient end. |
-| `color.surface.glass` | `#FFFFFFBF` | `#FFFFFF14` | `color.white-alpha.75` · tv: `color.white-alpha.8` | Raised panels over the page gradient. |
-| `color.surface.band` | `#02215E` | `#02215E` | `color.blue.800` · tv: `color.blue.800` | Page title band; use with the frame in tv mode. |
+| `color.surface.default` | `#FFFFFF` | `#FFFFFF14` | `color.neutral.0` · tv: `color.neutral-alpha.8` |  |
+| `color.surface.subtle` | `#F2F2F2` | `#010B24` | `color.neutral.100` · tv: `color.primary.950` |  |
+| `color.surface.brand-subtle` | `#EBF1FF` | `#FFFFFF29` | `color.primary.50` · tv: `color.neutral-alpha.16` |  |
+| `color.surface.inverse` | `#02215E` | `#F7F7F7` | `color.primary.800` · tv: `color.neutral.50` |  |
+| `color.surface.page-start` | `#F2F2F2` | `#02215E` | `color.neutral.100` · tv: `color.primary.800` | Page background, gradient start. |
+| `color.surface.page-end` | `#DDDDDD` | `#010B24` | `color.neutral.300` · tv: `color.primary.950` | Page background, gradient end. |
+| `color.surface.glass` | `#FFFFFFBF` | `#FFFFFF14` | `color.neutral-alpha.75` · tv: `color.neutral-alpha.8` | Raised panels over the page gradient. |
+| `color.surface.band` | `#02215E` | `#02215E` | `color.primary.800` · tv: `color.primary.800` | Page title band; use with the frame in tv mode. |
 
 ### Border
 
@@ -100,10 +100,10 @@ Lines around controls, panels and the focus ring.
 
 | Token | Default | tv | Points to | Use |
 |---|---|---|---|---|
-| `color.border.subtle` | `#DDDDDD` | `#FFFFFF29` | `color.neutral.300` · tv: `color.white-alpha.16` | Decorative; does not identify controls. |
+| `color.border.subtle` | `#DDDDDD` | `#FFFFFF29` | `color.neutral.300` · tv: `color.neutral-alpha.16` | Decorative; does not identify controls. |
 | `color.border.control` | `#6B6B6B` | `#DDDDDD` | `color.neutral.600` · tv: `color.neutral.300` | Outline of fields and controls. |
-| `color.border.focus` | `#184FBF` | `#FFFFFF` | `color.blue.500` · tv: `color.neutral.0` |  |
-| `color.border.error` | `#B3261E` | `#FF9B94` | `color.red.700` · tv: `color.red.300` |  |
+| `color.border.focus` | `#184FBF` | `#FFFFFF` | `color.primary.500` · tv: `color.neutral.0` |  |
+| `color.border.error` | `#B3261E` | `#FF9B94` | `color.error.700` · tv: `color.error.300` |  |
 
 ### Action
 
@@ -113,16 +113,16 @@ Interactive elements: buttons and links in their states.
 
 | Token | Default | tv | Points to | Use |
 |---|---|---|---|---|
-| `color.action.primary.default` | `#0A3B9E` | `#A8C3FA` | `color.blue.600` · tv: `color.blue.200` |  |
-| `color.action.primary.hover` | `#032D81` | `#D2E1FE` | `color.blue.700` · tv: `color.blue.100` |  |
-| `color.action.primary.pressed` | `#02215E` | `#EBF1FF` | `color.blue.800` · tv: `color.blue.50` |  |
-| `color.action.primary.foreground` | `#FFFFFF` | `#021741` | `color.neutral.0` · tv: `color.blue.900` |  |
-| `color.action.secondary.default` | `#0A3B9E` | `#D2E1FE` | `color.blue.600` · tv: `color.blue.100` |  |
-| `color.action.secondary.hover-bg` | `#EBF1FF` | `#FFFFFF29` | `color.blue.50` · tv: `color.white-alpha.16` |  |
-| `color.action.secondary.pressed-bg` | `#D2E1FE` | `#FFFFFF3D` | `color.blue.100` · tv: `color.white-alpha.24` |  |
-| `color.action.disabled.background` | `#F2F2F2` | `#FFFFFF14` | `color.neutral.100` · tv: `color.white-alpha.8` |  |
+| `color.action.primary.default` | `#0A3B9E` | `#A8C3FA` | `color.primary.600` · tv: `color.primary.200` |  |
+| `color.action.primary.hover` | `#032D81` | `#D2E1FE` | `color.primary.700` · tv: `color.primary.100` |  |
+| `color.action.primary.pressed` | `#02215E` | `#EBF1FF` | `color.primary.800` · tv: `color.primary.50` |  |
+| `color.action.primary.foreground` | `#FFFFFF` | `#021741` | `color.neutral.0` · tv: `color.primary.900` |  |
+| `color.action.secondary.default` | `#0A3B9E` | `#D2E1FE` | `color.primary.600` · tv: `color.primary.100` |  |
+| `color.action.secondary.hover-bg` | `#EBF1FF` | `#FFFFFF29` | `color.primary.50` · tv: `color.neutral-alpha.16` |  |
+| `color.action.secondary.pressed-bg` | `#D2E1FE` | `#FFFFFF3D` | `color.primary.100` · tv: `color.neutral-alpha.24` |  |
+| `color.action.disabled.background` | `#F2F2F2` | `#FFFFFF14` | `color.neutral.100` · tv: `color.neutral-alpha.8` |  |
 | `color.action.disabled.foreground` | `#9E9E9E` | `#6B6B6B` | `color.neutral.400` · tv: `color.neutral.600` |  |
-| `color.action.disabled.border` | `#DDDDDD` | `#FFFFFF29` | `color.neutral.300` · tv: `color.white-alpha.16` |  |
+| `color.action.disabled.border` | `#DDDDDD` | `#FFFFFF29` | `color.neutral.300` · tv: `color.neutral-alpha.16` |  |
 
 ### Feedback
 
@@ -132,19 +132,19 @@ Status messages. Always paired with text or an icon, never color alone.
 
 | Token | Default | tv | Points to | Use |
 |---|---|---|---|---|
-| `color.feedback.success.foreground` | `#146C2E` | `#7BD99A` | `color.green.700` · tv: `color.green.300` |  |
-| `color.feedback.success.background` | `#E8F5EC` | `#FFFFFF14` | `color.green.50` · tv: `color.white-alpha.8` |  |
-| `color.feedback.success.border` | `#146C2E` | `#7BD99A` | `color.green.700` · tv: `color.green.300` |  |
-| `color.feedback.error.foreground` | `#B3261E` | `#FF9B94` | `color.red.700` · tv: `color.red.300` |  |
-| `color.feedback.error.background` | `#FCE9EA` | `#FFFFFF14` | `color.red.50` · tv: `color.white-alpha.8` |  |
-| `color.feedback.error.border` | `#B3261E` | `#FF9B94` | `color.red.700` · tv: `color.red.300` |  |
-| `color.feedback.warning.foreground` | `#8A5A00` | `#FFD27A` | `color.amber.700` · tv: `color.amber.300` |  |
-| `color.feedback.warning.background` | `#FFF4DC` | `#FFFFFF14` | `color.amber.50` · tv: `color.white-alpha.8` |  |
-| `color.feedback.warning.border` | `#8A5A00` | `#FFD27A` | `color.amber.700` · tv: `color.amber.300` |  |
-| `color.feedback.warning.solid` | `#F5A623` | `#8A5A00` | `color.amber.500` · tv: `color.amber.700` | With text.default on top; never sole indicator. |
-| `color.feedback.info.foreground` | `#0A5AA6` | `#8CC4F5` | `color.azure.700` · tv: `color.azure.300` |  |
-| `color.feedback.info.background` | `#E6F0FA` | `#FFFFFF14` | `color.azure.50` · tv: `color.white-alpha.8` |  |
-| `color.feedback.info.border` | `#0A5AA6` | `#8CC4F5` | `color.azure.700` · tv: `color.azure.300` |  |
+| `color.feedback.success.foreground` | `#146C2E` | `#7BD99A` | `color.success.700` · tv: `color.success.300` |  |
+| `color.feedback.success.background` | `#E8F5EC` | `#FFFFFF14` | `color.success.50` · tv: `color.neutral-alpha.8` |  |
+| `color.feedback.success.border` | `#146C2E` | `#7BD99A` | `color.success.700` · tv: `color.success.300` |  |
+| `color.feedback.error.foreground` | `#B3261E` | `#FF9B94` | `color.error.700` · tv: `color.error.300` |  |
+| `color.feedback.error.background` | `#FCE9EA` | `#FFFFFF14` | `color.error.50` · tv: `color.neutral-alpha.8` |  |
+| `color.feedback.error.border` | `#B3261E` | `#FF9B94` | `color.error.700` · tv: `color.error.300` |  |
+| `color.feedback.warning.foreground` | `#8A5A00` | `#FFD27A` | `color.warning.700` · tv: `color.warning.300` |  |
+| `color.feedback.warning.background` | `#FFF4DC` | `#FFFFFF14` | `color.warning.50` · tv: `color.neutral-alpha.8` |  |
+| `color.feedback.warning.border` | `#8A5A00` | `#FFD27A` | `color.warning.700` · tv: `color.warning.300` |  |
+| `color.feedback.warning.solid` | `#F5A623` | `#8A5A00` | `color.warning.500` · tv: `color.warning.700` | With text.default on top; never sole indicator. |
+| `color.feedback.info.foreground` | `#0A5AA6` | `#8CC4F5` | `color.info.700` · tv: `color.info.300` |  |
+| `color.feedback.info.background` | `#E6F0FA` | `#FFFFFF14` | `color.info.50` · tv: `color.neutral-alpha.8` |  |
+| `color.feedback.info.border` | `#0A5AA6` | `#8CC4F5` | `color.info.700` · tv: `color.info.300` |  |
 
 ### Focus
 

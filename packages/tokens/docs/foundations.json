@@ -1,60 +1,60 @@
 {
   "ramps": {
-    "blue": [
+    "primary": [
       {
         "step": "50",
         "value": "#EBF1FF",
-        "path": "color.blue.50"
+        "path": "color.primary.50"
       },
       {
         "step": "100",
         "value": "#D2E1FE",
-        "path": "color.blue.100"
+        "path": "color.primary.100"
       },
       {
         "step": "200",
         "value": "#A8C3FA",
-        "path": "color.blue.200"
+        "path": "color.primary.200"
       },
       {
         "step": "300",
         "value": "#6A97F0",
-        "path": "color.blue.300"
+        "path": "color.primary.300"
       },
       {
         "step": "400",
         "value": "#326CE2",
-        "path": "color.blue.400"
+        "path": "color.primary.400"
       },
       {
         "step": "500",
         "value": "#184FBF",
-        "path": "color.blue.500"
+        "path": "color.primary.500"
       },
       {
         "step": "600",
         "value": "#0A3B9E",
-        "path": "color.blue.600"
+        "path": "color.primary.600"
       },
       {
         "step": "700",
         "value": "#032D81",
-        "path": "color.blue.700"
+        "path": "color.primary.700"
       },
       {
         "step": "800",
         "value": "#02215E",
-        "path": "color.blue.800"
+        "path": "color.primary.800"
       },
       {
         "step": "900",
         "value": "#021741",
-        "path": "color.blue.900"
+        "path": "color.primary.900"
       },
       {
         "step": "950",
         "value": "#010B24",
-        "path": "color.blue.950"
+        "path": "color.primary.950"
       }
     ],
     "neutral": [
@@ -94,99 +94,99 @@
         "path": "color.neutral.900"
       }
     ],
-    "green": [
+    "success": [
       {
         "step": "50",
         "value": "#E8F5EC",
-        "path": "color.green.50"
+        "path": "color.success.50"
       },
       {
         "step": "300",
         "value": "#7BD99A",
-        "path": "color.green.300"
+        "path": "color.success.300"
       },
       {
         "step": "700",
         "value": "#146C2E",
-        "path": "color.green.700"
+        "path": "color.success.700"
       }
     ],
-    "red": [
+    "error": [
       {
         "step": "50",
         "value": "#FCE9EA",
-        "path": "color.red.50"
+        "path": "color.error.50"
       },
       {
         "step": "300",
         "value": "#FF9B94",
-        "path": "color.red.300"
+        "path": "color.error.300"
       },
       {
         "step": "700",
         "value": "#B3261E",
-        "path": "color.red.700"
+        "path": "color.error.700"
       }
     ],
-    "amber": [
+    "warning": [
       {
         "step": "50",
         "value": "#FFF4DC",
-        "path": "color.amber.50"
+        "path": "color.warning.50"
       },
       {
         "step": "300",
         "value": "#FFD27A",
-        "path": "color.amber.300"
+        "path": "color.warning.300"
       },
       {
         "step": "500",
         "value": "#F5A623",
-        "path": "color.amber.500"
+        "path": "color.warning.500"
       },
       {
         "step": "700",
         "value": "#8A5A00",
-        "path": "color.amber.700"
+        "path": "color.warning.700"
       }
     ],
-    "azure": [
+    "info": [
       {
         "step": "50",
         "value": "#E6F0FA",
-        "path": "color.azure.50"
+        "path": "color.info.50"
       },
       {
         "step": "300",
         "value": "#8CC4F5",
-        "path": "color.azure.300"
+        "path": "color.info.300"
       },
       {
         "step": "700",
         "value": "#0A5AA6",
-        "path": "color.azure.700"
+        "path": "color.info.700"
       }
     ],
-    "white-alpha": [
+    "neutral-alpha": [
       {
         "step": "8",
         "value": "#FFFFFF14",
-        "path": "color.white-alpha.8"
+        "path": "color.neutral-alpha.8"
       },
       {
         "step": "16",
         "value": "#FFFFFF29",
-        "path": "color.white-alpha.16"
+        "path": "color.neutral-alpha.16"
       },
       {
         "step": "24",
         "value": "#FFFFFF3D",
-        "path": "color.white-alpha.24"
+        "path": "color.neutral-alpha.24"
       },
       {
         "step": "75",
         "value": "#FFFFFFBF",
-        "path": "color.white-alpha.75"
+        "path": "color.neutral-alpha.75"
       }
     ]
   },
@@ -210,7 +210,7 @@
           "path": "color.text.muted",
           "set": "system",
           "type": "color",
-          "description": "Not on blue 100 or darker.",
+          "description": "Not on primary 100 or darker.",
           "alias": "color.neutral.600",
           "value": "#6B6B6B",
           "tvAlias": "color.neutral.300",
@@ -225,7 +225,7 @@
           "description": "",
           "alias": "color.neutral.0",
           "value": "#FFFFFF",
-          "tvAlias": "color.blue.900",
+          "tvAlias": "color.primary.900",
           "tv": "#021741",
           "css": "--color-text-inverse",
           "figma": "system/color/text/inverse"
@@ -235,9 +235,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.700",
+          "alias": "color.primary.700",
           "value": "#032D81",
-          "tvAlias": "color.blue.200",
+          "tvAlias": "color.primary.200",
           "tv": "#A8C3FA",
           "css": "--color-text-brand",
           "figma": "system/color/text/brand"
@@ -247,9 +247,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.500",
+          "alias": "color.primary.500",
           "value": "#184FBF",
-          "tvAlias": "color.blue.200",
+          "tvAlias": "color.primary.200",
           "tv": "#A8C3FA",
           "css": "--color-text-link",
           "figma": "system/color/text/link"
@@ -259,9 +259,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.700",
+          "alias": "color.primary.700",
           "value": "#032D81",
-          "tvAlias": "color.blue.100",
+          "tvAlias": "color.primary.100",
           "tv": "#D2E1FE",
           "css": "--color-text-link-hover",
           "figma": "system/color/text/link-hover"
@@ -290,7 +290,7 @@
           "description": "",
           "alias": "color.neutral.0",
           "value": "#FFFFFF",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-surface-default",
           "figma": "system/color/surface/default"
@@ -302,7 +302,7 @@
           "description": "",
           "alias": "color.neutral.100",
           "value": "#F2F2F2",
-          "tvAlias": "color.blue.950",
+          "tvAlias": "color.primary.950",
           "tv": "#010B24",
           "css": "--color-surface-subtle",
           "figma": "system/color/surface/subtle"
@@ -312,9 +312,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.50",
+          "alias": "color.primary.50",
           "value": "#EBF1FF",
-          "tvAlias": "color.white-alpha.16",
+          "tvAlias": "color.neutral-alpha.16",
           "tv": "#FFFFFF29",
           "css": "--color-surface-brand-subtle",
           "figma": "system/color/surface/brand-subtle"
@@ -324,7 +324,7 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.800",
+          "alias": "color.primary.800",
           "value": "#02215E",
           "tvAlias": "color.neutral.50",
           "tv": "#F7F7F7",
@@ -338,7 +338,7 @@
           "description": "Page background, gradient start.",
           "alias": "color.neutral.100",
           "value": "#F2F2F2",
-          "tvAlias": "color.blue.800",
+          "tvAlias": "color.primary.800",
           "tv": "#02215E",
           "css": "--color-surface-page-start",
           "figma": "system/color/surface/page-start"
@@ -350,7 +350,7 @@
           "description": "Page background, gradient end.",
           "alias": "color.neutral.300",
           "value": "#DDDDDD",
-          "tvAlias": "color.blue.950",
+          "tvAlias": "color.primary.950",
           "tv": "#010B24",
           "css": "--color-surface-page-end",
           "figma": "system/color/surface/page-end"
@@ -360,9 +360,9 @@
           "set": "system",
           "type": "color",
           "description": "Raised panels over the page gradient.",
-          "alias": "color.white-alpha.75",
+          "alias": "color.neutral-alpha.75",
           "value": "#FFFFFFBF",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-surface-glass",
           "figma": "system/color/surface/glass"
@@ -372,9 +372,9 @@
           "set": "system",
           "type": "color",
           "description": "Page title band; use with the frame in tv mode.",
-          "alias": "color.blue.800",
+          "alias": "color.primary.800",
           "value": "#02215E",
-          "tvAlias": "color.blue.800",
+          "tvAlias": "color.primary.800",
           "tv": "#02215E",
           "css": "--color-surface-band",
           "figma": "system/color/surface/band"
@@ -391,7 +391,7 @@
           "description": "Decorative; does not identify controls.",
           "alias": "color.neutral.300",
           "value": "#DDDDDD",
-          "tvAlias": "color.white-alpha.16",
+          "tvAlias": "color.neutral-alpha.16",
           "tv": "#FFFFFF29",
           "css": "--color-border-subtle",
           "figma": "system/color/border/subtle"
@@ -413,7 +413,7 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.500",
+          "alias": "color.primary.500",
           "value": "#184FBF",
           "tvAlias": "color.neutral.0",
           "tv": "#FFFFFF",
@@ -425,9 +425,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.red.700",
+          "alias": "color.error.700",
           "value": "#B3261E",
-          "tvAlias": "color.red.300",
+          "tvAlias": "color.error.300",
           "tv": "#FF9B94",
           "css": "--color-border-error",
           "figma": "system/color/border/error"
@@ -442,9 +442,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.600",
+          "alias": "color.primary.600",
           "value": "#0A3B9E",
-          "tvAlias": "color.blue.200",
+          "tvAlias": "color.primary.200",
           "tv": "#A8C3FA",
           "css": "--color-action-primary-default",
           "figma": "system/color/action/primary/default"
@@ -454,9 +454,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.700",
+          "alias": "color.primary.700",
           "value": "#032D81",
-          "tvAlias": "color.blue.100",
+          "tvAlias": "color.primary.100",
           "tv": "#D2E1FE",
           "css": "--color-action-primary-hover",
           "figma": "system/color/action/primary/hover"
@@ -466,9 +466,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.800",
+          "alias": "color.primary.800",
           "value": "#02215E",
-          "tvAlias": "color.blue.50",
+          "tvAlias": "color.primary.50",
           "tv": "#EBF1FF",
           "css": "--color-action-primary-pressed",
           "figma": "system/color/action/primary/pressed"
@@ -480,7 +480,7 @@
           "description": "",
           "alias": "color.neutral.0",
           "value": "#FFFFFF",
-          "tvAlias": "color.blue.900",
+          "tvAlias": "color.primary.900",
           "tv": "#021741",
           "css": "--color-action-primary-foreground",
           "figma": "system/color/action/primary/foreground"
@@ -490,9 +490,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.600",
+          "alias": "color.primary.600",
           "value": "#0A3B9E",
-          "tvAlias": "color.blue.100",
+          "tvAlias": "color.primary.100",
           "tv": "#D2E1FE",
           "css": "--color-action-secondary-default",
           "figma": "system/color/action/secondary/default"
@@ -502,9 +502,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.50",
+          "alias": "color.primary.50",
           "value": "#EBF1FF",
-          "tvAlias": "color.white-alpha.16",
+          "tvAlias": "color.neutral-alpha.16",
           "tv": "#FFFFFF29",
           "css": "--color-action-secondary-hover-bg",
           "figma": "system/color/action/secondary/hover-bg"
@@ -514,9 +514,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.blue.100",
+          "alias": "color.primary.100",
           "value": "#D2E1FE",
-          "tvAlias": "color.white-alpha.24",
+          "tvAlias": "color.neutral-alpha.24",
           "tv": "#FFFFFF3D",
           "css": "--color-action-secondary-pressed-bg",
           "figma": "system/color/action/secondary/pressed-bg"
@@ -528,7 +528,7 @@
           "description": "",
           "alias": "color.neutral.100",
           "value": "#F2F2F2",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-action-disabled-background",
           "figma": "system/color/action/disabled/background"
@@ -552,7 +552,7 @@
           "description": "",
           "alias": "color.neutral.300",
           "value": "#DDDDDD",
-          "tvAlias": "color.white-alpha.16",
+          "tvAlias": "color.neutral-alpha.16",
           "tv": "#FFFFFF29",
           "css": "--color-action-disabled-border",
           "figma": "system/color/action/disabled/border"
@@ -567,9 +567,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.green.700",
+          "alias": "color.success.700",
           "value": "#146C2E",
-          "tvAlias": "color.green.300",
+          "tvAlias": "color.success.300",
           "tv": "#7BD99A",
           "css": "--color-feedback-success-foreground",
           "figma": "system/color/feedback/success/foreground"
@@ -579,9 +579,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.green.50",
+          "alias": "color.success.50",
           "value": "#E8F5EC",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-feedback-success-background",
           "figma": "system/color/feedback/success/background"
@@ -591,9 +591,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.green.700",
+          "alias": "color.success.700",
           "value": "#146C2E",
-          "tvAlias": "color.green.300",
+          "tvAlias": "color.success.300",
           "tv": "#7BD99A",
           "css": "--color-feedback-success-border",
           "figma": "system/color/feedback/success/border"
@@ -603,9 +603,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.red.700",
+          "alias": "color.error.700",
           "value": "#B3261E",
-          "tvAlias": "color.red.300",
+          "tvAlias": "color.error.300",
           "tv": "#FF9B94",
           "css": "--color-feedback-error-foreground",
           "figma": "system/color/feedback/error/foreground"
@@ -615,9 +615,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.red.50",
+          "alias": "color.error.50",
           "value": "#FCE9EA",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-feedback-error-background",
           "figma": "system/color/feedback/error/background"
@@ -627,9 +627,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.red.700",
+          "alias": "color.error.700",
           "value": "#B3261E",
-          "tvAlias": "color.red.300",
+          "tvAlias": "color.error.300",
           "tv": "#FF9B94",
           "css": "--color-feedback-error-border",
           "figma": "system/color/feedback/error/border"
@@ -639,9 +639,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.amber.700",
+          "alias": "color.warning.700",
           "value": "#8A5A00",
-          "tvAlias": "color.amber.300",
+          "tvAlias": "color.warning.300",
           "tv": "#FFD27A",
           "css": "--color-feedback-warning-foreground",
           "figma": "system/color/feedback/warning/foreground"
@@ -651,9 +651,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.amber.50",
+          "alias": "color.warning.50",
           "value": "#FFF4DC",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-feedback-warning-background",
           "figma": "system/color/feedback/warning/background"
@@ -663,9 +663,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.amber.700",
+          "alias": "color.warning.700",
           "value": "#8A5A00",
-          "tvAlias": "color.amber.300",
+          "tvAlias": "color.warning.300",
           "tv": "#FFD27A",
           "css": "--color-feedback-warning-border",
           "figma": "system/color/feedback/warning/border"
@@ -675,9 +675,9 @@
           "set": "system",
           "type": "color",
           "description": "With text.default on top; never sole indicator.",
-          "alias": "color.amber.500",
+          "alias": "color.warning.500",
           "value": "#F5A623",
-          "tvAlias": "color.amber.700",
+          "tvAlias": "color.warning.700",
           "tv": "#8A5A00",
           "css": "--color-feedback-warning-solid",
           "figma": "system/color/feedback/warning/solid"
@@ -687,9 +687,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.azure.700",
+          "alias": "color.info.700",
           "value": "#0A5AA6",
-          "tvAlias": "color.azure.300",
+          "tvAlias": "color.info.300",
           "tv": "#8CC4F5",
           "css": "--color-feedback-info-foreground",
           "figma": "system/color/feedback/info/foreground"
@@ -699,9 +699,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.azure.50",
+          "alias": "color.info.50",
           "value": "#E6F0FA",
-          "tvAlias": "color.white-alpha.8",
+          "tvAlias": "color.neutral-alpha.8",
           "tv": "#FFFFFF14",
           "css": "--color-feedback-info-background",
           "figma": "system/color/feedback/info/background"
@@ -711,9 +711,9 @@
           "set": "system",
           "type": "color",
           "description": "",
-          "alias": "color.azure.700",
+          "alias": "color.info.700",
           "value": "#0A5AA6",
-          "tvAlias": "color.azure.300",
+          "tvAlias": "color.info.300",
           "tv": "#8CC4F5",
           "css": "--color-feedback-info-border",
           "figma": "system/color/feedback/info/border"

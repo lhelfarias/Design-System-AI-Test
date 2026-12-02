@@ -53,12 +53,12 @@ Token descriptions are 8 words at most. Details go in this file.
 
 ## Usage rules that cannot be inferred from the values
 
-- `color.text.muted` (#6B6B6B) is not used on blue 100 or darker (4.05:1); use `color.text.brand`.
+- `color.text.muted` (#6B6B6B) is not used on primary 100 or darker (4.05:1); use `color.text.brand`.
 - `color.border.subtle` (#DDDDDD, 1.36:1) is decorative only; controls use `color.border.control`.
 - `color.feedback.warning.solid` (#F5A623) is never the only indicator.
 - Disabled tokens are exempt from contrast requirements (WCAG 1.4.3).
-- `neutral.600` is 5.33:1 on white and 4.05:1 on blue 100, so it is not used as text on blue 100 or darker.
-- `amber.500` is 2.03:1 on white: fill only, with dark text on top (7.75:1).
+- `neutral.600` is 5.33:1 on white and 4.05:1 on primary 100, so it is not used as text on primary 100 or darker.
+- `warning.500` is 2.03:1 on white: fill only, with dark text on top (7.75:1).
 - Line height as a percentage (125%, 150%): Figma reads a unitless number as pixels. WCAG 1.4.12 requires tolerating 1.5.
 - `size.target-min` (44 px) is a system decision: WCAG 2.2 AA requires 24 px, AAA 44 px.
 - Error border of 2 px on fields (normal is 1 px), so errors do not rely on color alone. If sizes are added, each size defines its own width.
@@ -82,7 +82,7 @@ Use system variables in pages and component variables inside their component. Do
 A mode gives the same token another value. Components do not change: they keep using the same variable names.
 
 - A token stores its mode value in `$extensions.modes`, next to the default value:
-  `"default": { "$value": "{color.neutral.0}", "$extensions": { "modes": { "tv": "{color.white-alpha.8}" } } }`
+  `"default": { "$value": "{color.neutral.0}", "$extensions": { "modes": { "tv": "{color.neutral-alpha.8}" } } }`
 - `tv` is a dark mode for television: navy gradient background (`color.surface.page-start` → `page-end`), translucent "glass" surfaces (`color.surface.default`), light text and a white focus ring. `effect.blur.surface` is the background blur behind surfaces (0 by default, 24px in `tv`).
 - **CSS:** `css/tokens.css` has a `[data-theme="tv"]` block with the overrides. Set `data-theme="tv"` on the root element or on any section (the title band and the product hero use it on one block).
 - In CSS a `var()` is resolved where it is declared, so tokens that point at an overridden token (for example `--button-primary-background`) are declared again inside the `[data-theme]` block. The build does this automatically; without it, components inside a tv section would keep the default colors.
