@@ -19,7 +19,7 @@ export function ReferencePalette() {
         <div key={ramp} style={{ display: "flex", gap: 8, alignItems: "flex-start", flexWrap: "wrap" }}>
           <strong style={{ width: 110, paddingTop: 12 }}>{ramp}</strong>
           {steps.map((s) => (
-            <div key={s.step} style={{ width: 72, padding: ramp.includes("alpha") ? 4 : 0, borderRadius: 6, background: ramp.includes("alpha") ? "var(--color-blue-800)" : undefined, color: ramp.includes("alpha") ? "#FFFFFF" : undefined }}>
+            <div key={s.step} style={{ width: 72, padding: ramp.includes("alpha") ? 4 : 0, borderRadius: 6, background: ramp.includes("alpha") ? "var(--color-primary-800)" : undefined, color: ramp.includes("alpha") ? "#FFFFFF" : undefined }}>
               <div style={{ ...sw(`--${s.path.replace(/\./g, "-")}`), width: "100%", height: 44 }} />
               <div style={{ fontSize: 12 }}>{s.step}</div>
               <div style={{ ...mono, fontSize: 11, opacity: 0.8 }}>{s.value}</div>
